@@ -73,4 +73,7 @@ php artisan cache:clear
 
 php artisan migrate:fresh --seed
 
+
+php artisan reverb:start
+
 ```
